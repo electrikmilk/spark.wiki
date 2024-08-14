@@ -8,7 +8,7 @@ Spark provides a `Store` class for data reactivity.
 const counter = new Store(initialValue: any)
 ```
 
-### Set & Update Value
+### Set & Update
 
 To modify the value of the store, you can use `set()` to set the value explicitly.
 
@@ -24,7 +24,7 @@ countUpButton.onclick = () => {
 };
 ```
 
-### Modeling Value
+### Modeling the Value
 
 The `Store` provides the `model()` method to subscribe to updates to its value. Similar to the `update()` method, it accepts a handler that will be provided the initial value of the store, and then any subsequent updates to its value.
 
@@ -34,7 +34,7 @@ counter.model((value) => {
 });
 ```
 
-### Bind Elements to Value
+### Binding Elements
 
 You can subscribe an element to a store. For example, this would automatically model a value to an input and change the value of the store when the value of that input changes.
 
