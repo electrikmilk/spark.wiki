@@ -1,0 +1,29 @@
+## Resources
+
+There are 3 built-in types of resources:
+
+- `JavaScriptResource`
+- `StylesheetResource`
+- `GoogleFontResource`
+
+All of these extend the `Resource` class. Each resource overrides the `load()` method to load their specific type of resource.
+
+## Resource Manager
+
+These resources can then be provided to a `ResourceManager` which is given initial resources its then told to load.
+
+```javascript
+const resources = new ResourceManager(
+    new JavaScriptResource( CDN_URL ),
+);
+resources.load();
+```
+
+It can also be appended to and reloaded.
+
+```javascript
+resources.append(new JavaScriptResource( CDN_URL ));
+resources.load();
+```
+
+Each resource uses `createResourceTag()` which has a check to ensure that they do not reload the same resource twice.
