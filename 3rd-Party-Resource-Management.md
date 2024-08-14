@@ -14,17 +14,19 @@ These resources can then be provided to a `ResourceManager` which is given initi
 
 ```javascript
 const resources = new ResourceManager(
-    new JavaScriptResource( CDN_URL ),
+    new JavaScriptResource(CDN_URL),
 );
 resources.load();
 ```
 
-It can also be appended to and reloaded.
+It can also be conditionally appended to and reloaded.
 
 ```javascript
-resources.append(new JavaScriptResource( CDN_URL, {
-    crossOrigin: 'anonymous'
-}));
+if(load_THIS_resource) {
+    resources.append(new JavaScriptResource(CDN_URL, {
+        crossOrigin: 'anonymous'
+    }));
+}
 resources.load();
 ```
 
