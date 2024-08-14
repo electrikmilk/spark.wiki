@@ -87,12 +87,12 @@ The animations created using this method will also use the same configuration to
 
 ## Transition Element State
 
-Spark provides a function for animating the transitioning of the `innerHTML` of an element to new `innerHTML`. It handles the transition and animation.
-
-Do not use with user-generated or variable HTML.
+Spark provides a function for animating the transitioning of the state of an element to a new state. It calls a handler between fade animations.
 
 ```javascript
-transitionState(element, newHTML);
+await refreshElement(element, async (element) => {
+    // Change element...
+});
 ```
 
 ## Scenes & Actors
