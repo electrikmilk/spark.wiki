@@ -14,12 +14,12 @@ This will fetch the URL provided with `fetch()` and set the value of the store t
 posts.fetch();
 ```
 
-### Extend API Store
+### Extend Fetch Store
 
 To catch errors and add additional methods for an API endpoint response. Spark sets a method to override called `onError()` that is called when an error is caught when using the Fetch API.
 
 ```javascript
-class Articles extends APIStore {
+class Articles extends FetchStore {
     constructor() {
         super('https://example.com/api/v1/articles');
     }
