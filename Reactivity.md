@@ -46,4 +46,3 @@ counter.bind(inputElement);
 counter.size(); // Get the length of the value, otherwise returns 0.
 counter.empty(); // Returns a boolean based on if the value is empty.
 ```
-
