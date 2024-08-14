@@ -56,6 +56,8 @@ Get the difference between two arrays.
 arrayDiff(arr1, arr2);
 ```
 
+---
+
 ### Deep Compare Objects
 
 Deep compare sorts the two objects consistently then stringifies the objects and compares the two strings.
@@ -63,3 +65,5 @@ Deep compare sorts the two objects consistently then stringifies the objects and
 ```javascript
 deepCompare(obj1, obj2);
 ```
+
+
