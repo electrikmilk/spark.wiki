@@ -66,4 +66,12 @@ Deep compare sorts the two objects consistently then stringifies the objects and
 deepCompare(obj1, obj2);
 ```
 
+---
 
+### Sort Object
+
+Sort object by keys with an optional compare function.
+
+```javascript
+sortObj(obj, compareFn);
+```
