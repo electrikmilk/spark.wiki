@@ -85,6 +85,16 @@ Animation.animate(element: HTMLElement, keyframes: Keyframe[], duration = 1000, 
 
 The animations created using this method will also use the same configuration to give your animations a smooth feel and retain the changes made in the animation.
 
+## Transition Element State
+
+Spark provides a function for animating the transitioning of the state of an element to a new state. It handles the transition and animation.
+
+Do not use with user-generated or variable HTML.
+
+```javascript
+transitionState(element, newHTML);
+```
+
 ## Scenes & Actors
 
 Spark provides animation classes that extend the `Animation` object to create sequences of element animation.
