@@ -6,7 +6,7 @@ There are 3 built-in types of resources:
 - `StylesheetResource`
 - `GoogleFontResource`
 
-All of these extend the `Resource` class. Each resource overrides the `load()` method to load their specific type of resource.
+All of these extend the `Resource` class. Each resource overrides the `load()` method to load its specific type of resource.
 
 ## Resource Manager
 
@@ -22,7 +22,9 @@ resources.load();
 It can also be appended to and reloaded.
 
 ```javascript
-resources.append(new JavaScriptResource( CDN_URL ));
+resources.append(new JavaScriptResource( CDN_URL, {
+    crossOrigin: 'anonymous'
+}));
 resources.load();
 ```
 
