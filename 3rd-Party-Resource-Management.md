@@ -6,7 +6,7 @@ There are 3 built-in types of resources:
 - `StylesheetResource(href, attrs = {})`
 - `GoogleFontResource(name, weights = [400, 500, 600, 700])`
 
-All of these extend the `Resource` class. Each resource overrides the `load()` method to load its specific type of resource.
+All of these extend the `Resource` class. Each resource overrides the `load()` method to load its specific type of resource. `attrs` are passed to an [`element()`](https://github.com/electrikmilk/spark/wiki/HTML-&-DOM#element) function for the `</head>` tag the resource creates.
 
 ## Resource Manager
 
