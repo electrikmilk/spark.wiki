@@ -113,6 +113,6 @@ myScene.play();
 
 It is also still possible to play an individual `Actor`'s animation.
 
-```
+```javascript
 actor.play();
 ```
