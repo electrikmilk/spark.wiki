@@ -88,4 +88,8 @@ An `APIStore` extends a store and models its value on the response from the prov
 const posts = new APIStore("http://example.com/api/v1/posts", initialValue = {});
 ```
 
-This will
+This will fetch the URL provided with `fetch()` and set the value of the store to the JSON response. You can then refresh the value of the store using the `fetch()` method on the `APIStore`.
+
+```javascript
+posts.fetch();
+```
