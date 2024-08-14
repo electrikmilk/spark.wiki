@@ -57,6 +57,8 @@ counter.size(); // Get the length of the value, otherwise returns 0.
 counter.empty(); // Returns a boolean based on if the value is empty.
 ```
 
+Spark includes additional types of stores that extend the `Store` class but model their value based on handling various input.
+
 ## Media Store
 
 Spark provides a `MediaStore` that models its value based on if the provided CSS media query matches.
