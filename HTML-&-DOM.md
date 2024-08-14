@@ -26,9 +26,17 @@ Shorthand creates an HTML text node.
 text(string);
 ```
 
+### Sanitize HTML
+
+Remove any script tags from an HTML string.
+
+```javascript
+sanitizeHTML(HTMLString)
+```
+
 ## Unescape HTML
 
-Returns an `HTMLElement` containing sanitized HTML (script tags removed).
+Returns an `HTMLElement` containing unescaped and sanitized HTML (script tags removed).
 
 ```javascript
 unescapeHTML(HTMLString);
