@@ -11,8 +11,6 @@ Maybe? Possibly? Ever have something you just want to happen randomly?
 ```javascript
 if(spark.maybe()) { // Returns a random boolean.
     // ...
-} else {
-    // ...
 }
 ```
 
