@@ -1,12 +1,14 @@
 # Stores
 
+## Standard Data Store
+
 Spark provides a `Store` class for data reactivity.
 
 ```javascript
 const counter = new Store(initialValue: any)
 ```
 
-## Set & Update
+### Set & Update
 
 To modify the value of the store, you can use `set()` to set the value explicitly.
 
@@ -22,7 +24,7 @@ countUpButton.onclick = () => {
 };
 ```
 
-## Modeling the value
+### Modeling the value
 
 The `Store` provides the `model()` method to subscribe to updates to its value. Similar to the `update()` method, it accepts a handler that will be provided the initial value of the store, and then any subsequent updates to its value.
 
@@ -32,7 +34,7 @@ counter.model((value) => {
 });
 ```
 
-## Bind element
+### Bind element
 
 You can subscribe an element to a store. For example, this would automatically model a value to an input and change the value of the store when the value of that input changes.
 
@@ -40,9 +42,17 @@ You can subscribe an element to a store. For example, this would automatically m
 counter.bind(inputElement);
 ```
 
-## Misc
+### Misc
 
 ```javascript
 counter.size(); // Get the length of the value, otherwise returns 0.
 counter.empty(); // Returns a boolean based on if the value is empty.
+```
+
+## Media Store
+
+Spark provides a `MediaStore` that models it based on if a CSS media query matches.
+
+```javascript
+const darkMode = new MediaStore('(prefers-color-scheme: dark)');
 ```
