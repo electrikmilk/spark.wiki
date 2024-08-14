@@ -46,3 +46,20 @@ if(empty(value)) {
 }
 ```
 
+---
+
+### Array Differences
+
+Get the difference between two arrays.
+
+```javascript
+arrayDiff(arr1, arr2);
+```
+
+### Deep Compare Objects
+
+Deep compare sorts the two objects consistently then stringifies the objects and compares the two strings.
+
+```javascript
+deepCompare(obj1, obj2);
+```
