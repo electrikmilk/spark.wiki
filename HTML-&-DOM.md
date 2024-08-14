@@ -1,6 +1,6 @@
 ## Element
 
-```
+```javascript
 element(...elements);
 ```
 
