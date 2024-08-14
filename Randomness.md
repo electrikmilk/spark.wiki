@@ -38,7 +38,7 @@ spark.hash(length = 6);
 Create a random ID string with a prefix and appended alphanumeric hash.
 
 ```javascript
-randomID(prefix = 'id-', length = 6) // e.g. "id-2wvR"
+spark.randomID(prefix = 'id-', length = 6) // e.g. "id-2wvR"
 ```
 
 ## Random Number Generator
