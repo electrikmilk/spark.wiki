@@ -30,4 +30,4 @@ if(load_THIS_resource) {
 resources.load();
 ```
 
-Each resource uses `createResourceTag()` which has a check to ensure that they do not reload the same resource twice.
+Each resource adds a tag to the document `</head>` using `createResourceTag()` which has a check to ensure that they do not reload the same resource twice.
