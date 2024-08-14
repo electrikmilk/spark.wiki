@@ -1,0 +1,59 @@
+## Element
+
+```
+element(...elements);
+```
+
+Creates and returns an HTML element. Appends `elements` to the created element.
+
+```javascript
+element(
+    element(),
+);
+```
+
+It can also contain objects for the configuration of the element, either containing attributes or properties.
+
+```javascript
+element({tag: "button"}, text("Button Text"));
+```
+
+## Text Node
+
+Shorthand creates an HTML text node.
+
+```
+text(string);
+```
+
+## Unescape HTML
+
+Returns an `HTMLElement` containing sanitized HTML (script tags removed).
+
+```javascript
+unescapeHTML(HTMLString);
+```
+
+## Tag Name
+
+Get the element tag name in lowercase.
+
+```javascript
+tagName(element);
+```
+
+## Is Input Element
+
+Check if an element accepts text input.
+
+```javascript
+inputTag(element);
+```
+
+## Get element selector
+
+Generate selector for an element based on ID and class.
+
+```javascript
+getSelector(element);
+```
