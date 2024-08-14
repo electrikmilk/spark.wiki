@@ -80,7 +80,39 @@ Animation.bounce(element, duration = 500, iterations = 1)` // Bounces a few time
 You can also create your custom animations that the standard methods use to achieve their animations.
 
 ```javascript
-Animation.animate(element: HTMLElement, keyframes: Keyframe[], duration = 1000, iterations = 1)
+Animation.animate(element: HTMLElement, keyframes: Keyframe[], duration = 1000, iterations = 1);
 ```
 
 The animations created using this method will also use the same configuration to give your animations a smooth feel and retain the changes made in the animation.
+
+## Scenes & Actors
+
+Spark provides animation classes that extend the `Animation` object to create sequences of element animation.
+
+### Actors
+
+The `Actor` class is an abstraction of `Animation.animate(...)` for a sequencing context. Its constructor has the same signature. An `Actor` is meant to play a part in a `Scene`.
+
+```
+new Actor(element: HTMLElement, keyframes: Keyframe[], duration = 1000, iterations = 1);
+```
+
+### Scenes
+
+The `Scene` class accepts `Actor` arguments.
+
+```javascript
+const myScene = new Scene(...Actor[]);
+```
+
+A `Scene` can then be `play()`'d.
+
+```javascript
+myScene.play();
+```
+
+This will then play each actor's animation asynchronously.
+
+```
+actor.play();
+```
