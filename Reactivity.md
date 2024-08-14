@@ -67,21 +67,6 @@ Spark provides a `MediaStore` that models its value based on if the provided CSS
 const darkMode = new MediaStore('(prefers-color-scheme: dark)');
 ```
 
-## Random Store
-
-A `RandomStore` is an extension of `Store` and `RNG`* (*just borrows the `new()` method).
-
-```javascript
-const randomY = new RandomStore(0,0,window.innerHeight);
-
-// Subscribe to random value.
-randomY.model(() => {
-    // ...
-});
-
-randomY.new(); // Subscriber gets a new random value based on min and max.
-```
-
 ## API Store
 
 An `APIStore` extends a store and models its value on the response from the provided URL using the native [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API). The initial value is an empty object, but you can optionally specify an object with empty values.
