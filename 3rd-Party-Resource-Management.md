@@ -19,7 +19,7 @@ const resources = new ResourceManager(
 resources.load();
 ```
 
-It can also be conditionally appended to and reloaded.
+Or it can then be appended to and then loaded.
 
 ```javascript
 if(load_THIS_resource) {
