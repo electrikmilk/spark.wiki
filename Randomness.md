@@ -4,6 +4,18 @@
 randomInt(min, max)
 ```
 
+## Maybe? Possibly?
+
+Ever have something you just want to happen randomly? Returns a random boolean.
+
+```javascript
+if(maybe()) {
+    // ...
+} else {
+    // ...
+}
+```
+
 ## Random Number Generator
 
 Spark provides an `RNG` class for random number generation using the same min and max.
