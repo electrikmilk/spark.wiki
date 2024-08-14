@@ -59,7 +59,7 @@ counter.empty(); // Returns a boolean based on if the value is empty.
 
 ## Media Store
 
-Spark provides a `MediaStore` that models its value based on if the CSS media query matches.
+Spark provides a `MediaStore` that models its value based on if the provided CSS media query matches.
 
 ```javascript
 const darkMode = new MediaStore('(prefers-color-scheme: dark)');
