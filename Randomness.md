@@ -30,3 +30,4 @@ randomY.model(() => {
 });
 
 randomY.new(); // Subscriber gets a new random value based on min and max.
+```
