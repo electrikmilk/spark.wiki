@@ -64,3 +64,19 @@ Spark provides a `MediaStore` that models its value based on if the provided CSS
 ```javascript
 const darkMode = new MediaStore('(prefers-color-scheme: dark)');
 ```
+
+
+## Random Store
+
+A `RandomStore` is an extension of `Store` and `RNG`* (*just borrows the `new()` method).
+
+```javascript
+const randomY = new RandomStore(0,0,window.innerHeight);
+
+// Subscribe to random value.
+randomY.model(() => {
+    // ...
+});
+
+randomY.new(); // Subscriber gets a new random value based on min and max.
+```
