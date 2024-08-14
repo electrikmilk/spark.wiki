@@ -21,7 +21,7 @@ x.new(); // Creates a new random value and returns it.
 
 A `RandomStore` is an extension of `Store` and `RNG`* (*just borrows the `new()` method).
 
-```
+```javascript
 const randomY = new RandomStore(0,0,window.innerHeight);
 
 // Subscribe to random value.
