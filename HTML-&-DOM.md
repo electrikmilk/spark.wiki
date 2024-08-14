@@ -65,3 +65,11 @@ Generate selector for an element based on ID and class.
 ```javascript
 getSelector(element);
 ```
+
+## Lazy Image
+
+Create an image element that will lazy load an image. `attrs` is passed to an [`element()`](https://github.com/electrikmilk/spark/wiki/HTML-&-DOM#element) function.
+
+```javascript
+lazyImage(src, attrs = {});
+```
