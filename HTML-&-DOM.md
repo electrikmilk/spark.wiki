@@ -22,7 +22,7 @@ element({tag: "button"}, text("Button Text"));
 
 Shorthand creates an HTML text node.
 
-```
+```javascript
 text(string);
 ```
 
