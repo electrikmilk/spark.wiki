@@ -32,13 +32,18 @@ counter.model((value) => {
 });
 ```
 
+## Bind element
+
+You can subscribe an element to a store. For example, this would automatically model a value to an input and change the value of the store when the value of that input changes.
+
+```javascript
+counter.bind(inputElement);
+```
+
 ## Misc
 
 ```javascript
 counter.size(); // Get the length of the value, otherwise returns 0.
-```
-
-```javascript
-counter.size(); // Get the length of the value, otherwise returns 0.
+counter.empty(); // Returns a boolean based on if the value is empty.
 ```
 
