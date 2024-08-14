@@ -79,3 +79,13 @@ randomY.model(() => {
 
 randomY.new(); // Subscriber gets a new random value based on min and max.
 ```
+
+## API Store
+
+An `APIStore` extends a store and models its value on the response from the provided URL using the native [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API). The initial value is an empty object, but you can optionally specify an object with empty values.
+
+```javascript
+const posts = new APIStore("http://example.com/api/v1/posts", initialValue = {});
+```
+
+This will
