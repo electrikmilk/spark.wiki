@@ -98,7 +98,7 @@ posts.fetch();
 
 To catch errors and add additional methods for an API endpoint response. Spark sets a method to override called `onError()` that is called when an error is caught when using the Fetch API.
 
-```
+```javascript
 class Articles extends APIStore {
     constructor() {
         super('https://example.com/api/v1/articles');
