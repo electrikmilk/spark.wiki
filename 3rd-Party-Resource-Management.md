@@ -2,9 +2,9 @@
 
 There are 3 built-in types of resources:
 
-- `JavaScriptResource`
-- `StylesheetResource`
-- `GoogleFontResource`
+- `JavaScriptResource(src, attrs = {})`
+- `StylesheetResource(href, attrs = {})`
+- `GoogleFontResource(name, weights = [400, 500, 600, 700])`
 
 All of these extend the `Resource` class. Each resource overrides the `load()` method to load its specific type of resource.
 
