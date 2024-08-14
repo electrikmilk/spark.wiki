@@ -42,6 +42,14 @@ You can subscribe an element to a store. For example, this would automatically m
 counter.bind(inputElement);
 ```
 
+You can optionally provide a custom handler for when this element is updated.
+
+```javascript
+counter.bind(inputElement, (element, value) {
+   element.style.display = value ? 'block' : 'none';
+});
+```
+
 ### Misc
 
 ```javascript
