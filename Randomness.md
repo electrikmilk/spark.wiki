@@ -1,7 +1,7 @@
 ## Random Number
 
 ```javascript
-randomInt(min, max)
+spark.randomInt(min, max);
 ```
 
 ## Random Boolean
@@ -9,11 +9,36 @@ randomInt(min, max)
 Maybe? Possibly? Ever have something you just want to happen randomly?
 
 ```javascript
-if(maybe()) { // Returns a random boolean.
+if(spark.maybe()) { // Returns a random boolean.
     // ...
 } else {
     // ...
 }
+```
+
+## Random Value
+
+Return a random value from a set of values or an array.
+
+```javascript
+spark.randomValue(1,2,3);
+spark.randomValue(...[1,2,3]);
+```
+
+## Random Hash
+
+Generates a random alphanumeric hash.
+
+```javascript
+spark.hash(length = 6);
+```
+
+## Random ID
+
+Create a random ID string with a prefix and appended alphanumeric hash.
+
+```javascript
+randomID(prefix = 'id-', length = 6) // e.g. "id-2wvR"
 ```
 
 ## Random Number Generator
