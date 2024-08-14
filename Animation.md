@@ -1,0 +1,86 @@
+Spark provides functions and classes for standard UI animation and creating custom sequences of smooth general HTML element animation.
+
+## `Animation`
+
+Spark provides an `Animation` object with functions for easily animating elements with standard animations included with Spark. All animations animate forwards with a custom cubic-bezier easing to create a nice smooth feel.
+
+### Standard Animations
+
+```javascript
+Animation.fadeIn(element, duration = 300)
+```
+
+```javascript
+Animation.fadeOut(element, duration = 300)
+```
+
+#### Scale up in or out of place while fading in/out
+
+```javascript
+Animation.fadeInUp(element, duration = 1000)
+```
+
+```javascript
+Animation.fadeInLeft(element, duration = 1000)
+```
+
+```javascript
+Animation.fadeInRight(element, duration = 1000)
+```
+
+```javascript
+Animation.fadeOutDown(element, duration = 1000)
+```
+
+```javascript
+Animation.fadeOutLeft(element, duration = 1000)
+```
+
+```javascript
+Animation.fadeOutRight(element, duration = 1000)
+```
+
+
+#### Misc
+
+```javascript
+Animation.focusIn(element, duration = 300)` // Unblurs and fades in.
+```
+
+```javascript
+Animation.blurOut(element, duration = 300)` // Blurs and fades out.
+```
+
+```javascript
+Animation.shrink(element, duration = 1000)` // Scales down to being hidden.
+```
+
+```javascript
+Animation.grow(element, duration = 1000)` // Scales from being hidden.
+```
+
+```javascript
+Animation.rotate(element, duration = 1000, iterations = 1)` // Spins 360 degrees.
+```
+
+```javascript
+Animation.flip(element, duration = 500)` // Flips the element horizontally
+```
+
+```javascript
+Animation.shake(element, duration = 1000, iterations = 1)` // Shakes from left and right.
+```
+
+```javascript
+Animation.bounce(element, duration = 500, iterations = 1)` // Bounces a few times then stops.
+```
+
+### The `animate()` Method
+
+You can also create your custom animations that the standard methods use to achieve their animations.
+
+```javascript
+Animation.animate(element: HTMLElement, keyframes: Keyframe[], duration = 1000, iterations = 1)
+```
+
+The animations created using this method will also use the same configuration to give your animations a smooth feel and retain the changes made in the animation.
