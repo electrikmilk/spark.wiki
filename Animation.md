@@ -93,8 +93,8 @@ Spark provides animation classes that extend the `Animation` object to create se
 
 The `Actor` class is an abstraction of `Animation.animate(...)` for a sequencing context. Its constructor has the same signature. An `Actor` is meant to play a part in a `Scene`.
 
-```
-new Actor(element: HTMLElement, keyframes: Keyframe[], duration = 1000, iterations = 1);
+```javascript
+const actor = new Actor(element: HTMLElement, keyframes: Keyframe[], duration = 1000, iterations = 1);
 ```
 
 ### Scenes
@@ -102,7 +102,7 @@ new Actor(element: HTMLElement, keyframes: Keyframe[], duration = 1000, iteratio
 The `Scene` class accepts `Actor` arguments.
 
 ```javascript
-const myScene = new Scene(...Actor[]);
+const myScene = new Scene(actor, ...Actor[]);
 ```
 
 A `Scene` can then be `play()`'d. This will then play each `Actor`'s animation asynchronously.
