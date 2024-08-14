@@ -1,1 +1,1 @@
-Welcome to the Spark wiki!
+Welcome to the ⚡️ wiki!
