@@ -4,12 +4,12 @@
 randomInt(min, max)
 ```
 
-## Maybe? Possibly?
+## Random Boolean
 
-Ever have something you just want to happen randomly? Returns a random boolean.
+Maybe? Possibly? Ever have something you just want to happen randomly?
 
 ```javascript
-if(maybe()) {
+if(maybe()) { // Returns a random boolean.
     // ...
 } else {
     // ...
