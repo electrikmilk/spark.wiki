@@ -1,6 +1,6 @@
 ## Convert object to CSS
 
-Spark provides a function that will turn an object of CSS rules, where the key is the selector and the value is an object containing properties with values.
+Spark provides a function that will turn an object of CSS rules, where the key is the selector and the value is an object containing properties with values, into a CSS string.
 
 ```javascript
 obj2CSS({"input":{"color":"green"}}); // Result: input{color:green;}
