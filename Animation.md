@@ -115,13 +115,13 @@ The `Scene` class accepts `Actor` arguments.
 const myScene = new Scene(actor, ...Actor[]);
 ```
 
-A `Scene` can then be `play()`'d. This will then play each `Actor`'s animation at the same time.
+A `Scene` can then be `play()`'d. This will then play each `Actor`'s animation syncronously.
 
 ```javascript
 myScene.play();
 ```
 
-It is also still possible to play an individual `Actor`'s animation.
+Playing an individual `Actor`'s animation is also still possible.
 
 ```javascript
 actor.play();
