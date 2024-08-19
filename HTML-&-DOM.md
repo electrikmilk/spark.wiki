@@ -26,7 +26,7 @@ Shorthand creates an HTML text node.
 text(string);
 ```
 
-### Sanitize HTML
+## Sanitize HTML
 
 Remove any script tags from an HTML string.
 
