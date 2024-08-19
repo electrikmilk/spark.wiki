@@ -63,7 +63,7 @@ arrayDiff(arr1, arr2);
 Compare the keys and values of an array.
 
 ```javascript
-arrayCompare(obj1, obj2);
+arrayCompare(array1, array2);
 ```
 
 ---
