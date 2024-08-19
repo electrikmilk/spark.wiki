@@ -1,4 +1,4 @@
-## `LocalStorageValue`
+## Manage Local Storage Item
 
 Spark provides a class for using a local storage value while keeping the value type intact. It also allows for a default value and provides useful methods like `size()` and `empty()`.
 
@@ -23,7 +23,7 @@ firstLaunch.size(); // Gets the size of the local storage value.
 firstLaunch.value(); // Get local storage value with no default value.
 ```
 
-## `LocalStorageStore`
+## Local Storage Store
 
 Spark also provides a `Store` for local storage item values. It uses a `LocalStorageValue` object to get and set the value of the local storage item. Methods `remove()` and `clear()` are passed through.
 
