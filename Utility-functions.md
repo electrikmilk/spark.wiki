@@ -58,12 +58,22 @@ arrayDiff(arr1, arr2);
 
 ---
 
-### Deep Compare Objects
+### Compare Arrays
+
+Compare the keys and values of an array.
+
+```javascript
+arrayCompare(obj1, obj2);
+```
+
+---
+
+### Compare Objects
 
 Deep compare sorts the two objects consistently then stringifies the objects and compares the two strings.
 
 ```javascript
-deepCompare(obj1, obj2);
+objCompare(obj1, obj2);
 ```
 
 ---
