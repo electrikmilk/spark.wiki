@@ -58,11 +58,3 @@ counter.empty(); // Returns a boolean based on if the value is empty.
 ```
 
 Spark includes additional types of stores that extend the `Store` class but model their value based on handling various input.
-
-## Media Store
-
-Spark provides a `MediaStore` that models its value based on if the provided CSS media query matches.
-
-```javascript
-const darkMode = new MediaStore('(prefers-color-scheme: dark)');
-```
