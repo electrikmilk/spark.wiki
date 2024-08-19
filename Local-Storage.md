@@ -25,7 +25,7 @@ firstLaunch.value(); // Get local storage value with no default value.
 
 ## Local Storage Store
 
-Spark also provides a `Store` for local storage item values. It uses a `LocalStorageValue` object to get and set the value of the local storage item. Methods `remove()` and `clear()` are passed through.
+Spark also provides a `Store` for local storage items. It uses a `LocalStorageValue` object to get and set the value of the local storage item. Methods `remove()` and `clear()` are passed through.
 
 ```javascript
 new LocalStorageStore(key, defaultValue);
