@@ -54,7 +54,7 @@ x.new(); // Creates a new random value and returns it.
 
 ## Random Store
 
-A `RandomStore` is an extension of `Store` and `RNG`* (*just borrows the `new()` method).
+A `RandomStore` is an extension of [`Store`](https://github.com/electrikmilk/spark/wiki/Reactivity#standard-data-store) and `RNG`* (*just borrows the `new()` method).
 
 ```javascript
 const randomY = new RandomStore(0,0,window.innerHeight);
