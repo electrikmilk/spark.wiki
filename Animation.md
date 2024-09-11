@@ -14,7 +14,7 @@ Animation.fadeIn(element, duration = 300)
 Animation.fadeOut(element, duration = 300)
 ```
 
-#### Scale up in or out of place while fading in/out
+#### Move up in or out of place while fading in/out
 
 ```javascript
 Animation.fadeInUp(element, duration = 1000)
