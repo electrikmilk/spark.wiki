@@ -26,5 +26,5 @@ urlParams.set('status', newStatus);
 ```
 
 ```
-https://example.com/page?status=all
+https://example.com/page?status=pending
 ```
