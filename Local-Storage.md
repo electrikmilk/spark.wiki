@@ -10,7 +10,7 @@ const firstLaunch = new LocalStorageValue(key: 'firstLaunch', defaultValue: true
 
 firstLaunch.get(); // Get local storage value or default value if empty.
 
-firstLaunch.set(newValue); // sets it to new value and preserves value type.
+firstLaunch.set(newValue); // Sets it to new value and preserves value type.
 
 firstLaunch.clear(); // Sets key value to null.
 
