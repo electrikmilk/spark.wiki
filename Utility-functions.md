@@ -15,7 +15,7 @@ await nextFrame();
 Sleep for `ms` milliseconds.
 
 ```javascript
-await sleep(1000);
+await sleep(ms);
 ```
 
 ---
