@@ -1,4 +1,4 @@
-Spark provides general helpful utility functions.
+Spark provides basic utility functions.
 
 ### Next Frame
 
