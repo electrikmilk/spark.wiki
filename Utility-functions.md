@@ -22,7 +22,7 @@ await sleep(ms);
 
 ### Is Equal
 
-Check if the two values are truly equal. Deep compare for objects and arrays.
+Check if the two values are truly equal. Generally only recommended for deep comparison of objects or arrays.
 
 ```javascript
 if(equal(value1,value2)) {
