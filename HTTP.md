@@ -16,7 +16,7 @@ This will fetch the URL provided with `fetch()` and set the value of the store t
 posts.fetch();
 ```
 
-### Extending Fetch Store
+## Extending Fetch Store
 
 Extending the `FetchStore` is recommended for loading page content.
 
@@ -33,7 +33,7 @@ class Articles extends FetchStore {
 
 Content is usually expected to load almost immediately and this can lead to `fetch()`-fatigue if called outside the constructor.
 
-## Error Handling
+### Error Handling
 
 To catch errors and add additional methods for an API endpoint response. Spark sets a method to override called `onError()`, which is called when an error is caught in the request.
 
