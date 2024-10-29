@@ -12,7 +12,7 @@ spark.define('randomX', randomX);
 
 ## Get Object Reference
 
-Somewhere else can then get the same object by reference using `ref(key)`.
+In another part of your application, you can then get the same object by reference using `ref(key)`.
 
 ```javascript
 spark.ref('randomX');
