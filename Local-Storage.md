@@ -27,7 +27,7 @@ Keep in mind, the local storage item is managed by Spark. It preserves the type 
 
 ## Local Storage Store
 
-Spark also provides a `Store` for local storage items. It uses a `LocalStorageValue` object to get and set the value of the local storage item. Methods `remove()` and `clear()` are passed through.
+Spark also provides a `Store` for modeling local storage items. It uses a `LocalStorageValue` object to get and set the value of the local storage item. Methods `remove()` and `clear()` are passed through.
 
 ```javascript
 new LocalStorageStore(key, defaultValue);
