@@ -31,7 +31,7 @@ text(string);
 Remove any script tags from an HTML string.
 
 ```javascript
-sanitizeHTML(HTMLString)
+sanitizeHTML("<script>console.log(\"hacked!\");</script>")
 ```
 
 ## Unescape HTML
@@ -39,7 +39,7 @@ sanitizeHTML(HTMLString)
 Returns an `HTMLElement` containing unescaped and sanitized HTML (script tags removed).
 
 ```javascript
-unescapeHTML(HTMLString);
+unescapeHTML("<script>console.log(\"hacked!\");</script><div>Just some HTML code. :-)</div>");
 ```
 
 ## Tag Name
