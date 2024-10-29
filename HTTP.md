@@ -18,6 +18,19 @@ posts.fetch();
 
 ### Extend Fetch Store
 
+Extending the `FetchStore` is recommended for loading large amounts of data.
+
+This also allows you to automatically fetch in the constructor if desired. This isn't done automatically in the base `FetchStore`, as only loading HTTP resources when they are used can make for more performant code, but may not be practical for all use cases. Content is usually expected to load almost immediately and this can lead to `fetch()`-fatigu e if called outside the constructor.
+
+```javascript
+class Articles extends FetchStore {
+    constructor() {
+        super('https://example.com/api/v1/articles');
+        this.fetch();
+    }
+}
+```
+
 To catch errors and add additional methods for an API endpoint response. Spark sets a method to override called `onError()`, which is called when an error is caught in the request.
 
 ```javascript
@@ -28,19 +41,6 @@ class Articles extends FetchStore {
 
     onError(err) {
         // handle error
-    }
-}
-```
-
-By extending, you can also automatically fetch in the constructor if desired. This isn't done automatically in the base `FetchStore`, as only loading HTTP resources when they are used can make for more performant code.
-
-When multiple things need to be loaded in, such as various lists of data, an extension is much more called for anyhow.
-
-```javascript
-class Articles extends FetchStore {
-    constructor() {
-        super('https://example.com/api/v1/articles');
-        this.fetch();
     }
 }
 ```
