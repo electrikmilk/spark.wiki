@@ -1,3 +1,5 @@
+## Busy State
+
 On almost all HTTP objects in Spark, there is a `busy` property with a [`Store`](https://github.com/electrikmilk/spark/wiki/Reactivity#standard-data-store) as the value so that its busy state can be modeled.
 
 ## Fetch Store
