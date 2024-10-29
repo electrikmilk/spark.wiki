@@ -16,7 +16,7 @@ This will fetch the URL provided with `fetch()` and set the value of the store t
 posts.fetch();
 ```
 
-### Extend Fetch Store
+### Extending Fetch Store
 
 Extending the `FetchStore` is recommended for loading large amounts of data.
 
