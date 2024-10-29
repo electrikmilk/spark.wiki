@@ -60,7 +60,7 @@ arrayDiff(arr1, arr2);
 
 ### Compare Arrays
 
-Compare the keys and values of an array.
+Compare the keys and values of an array. Returns a boolean.
 
 ```javascript
 arrayCompare(array1, array2);
@@ -73,7 +73,7 @@ arrayCompare(array1, array2);
 Deep compare sorts the two objects consistently then stringifies the objects and compares the two strings.
 
 ```javascript
-objCompare(obj1, obj2);
+objCompare(obj1, obj2); Returns a boolean.
 ```
 
 ---
