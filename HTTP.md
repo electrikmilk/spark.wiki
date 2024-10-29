@@ -18,7 +18,7 @@ posts.fetch();
 
 ### Extending Fetch Store
 
-Extending the `FetchStore` is recommended for loading large amounts of data.
+Extending the `FetchStore` is recommended for loading page content.
 
 This also allows you to automatically fetch in the constructor if desired. This isn't done automatically in the base `FetchStore`, as only loading HTTP resources when they are used can make for more performant code, but may not be practical for all use cases.
 
