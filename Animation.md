@@ -87,12 +87,18 @@ The animations created using this method will also use the same configuration to
 
 ## Transition Element State
 
-Spark provides a function for animating the transitioning of the state of an element to a new state. It awaits a provided handler between fade animations.
+Spark provides a function for animating the transitioning of the state of an element to a new state. It fades out the element and then awaits a provided handler function, then fades the element back in.
 
 ```javascript
 await refreshElement(element, async (element) => {
     // Change element...
 });
+```
+
+`element` is passed to the handler function to allow for generic update functions:
+
+```javascript
+await refreshElement(element, updateSomethingGeneric);
 ```
 
 ## Scenes & Actors
