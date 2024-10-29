@@ -70,10 +70,10 @@ arrayCompare(array1, array2);
 
 ### Compare Objects
 
-Deep compare sorts the two objects consistently then stringifies the objects and compares the two strings.
+Deep compare sorts the two objects consistently then stringifies the objects and compares the two strings. Returns a boolean.
 
 ```javascript
-objCompare(obj1, obj2); Returns a boolean.
+objCompare(obj1, obj2);
 ```
 
 ---
