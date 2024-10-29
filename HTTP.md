@@ -18,7 +18,7 @@ posts.fetch();
 
 ### Extend Fetch Store
 
-To catch errors and add additional methods for an API endpoint response. Spark sets a method to override called `onError()` that is called when an error is caught when using the Fetch API.
+To catch errors and add additional methods for an API endpoint response. Spark sets a method to override called `onError()`, which is called when an error is caught in the request.
 
 ```javascript
 class Articles extends FetchStore {
@@ -28,6 +28,17 @@ class Articles extends FetchStore {
 
     onError(err) {
         // handle error
+    }
+}
+```
+
+By extending, you can also automatically fetch in the constructor if desired. This isn't done automatically in `FetchStore` for performance considerations, as HTTP resources should only be loaded when needed.
+
+```javascript
+class Articles extends FetchStore {
+    constructor() {
+        super('https://example.com/api/v1/articles');
+        this.fetch();
     }
 }
 ```
