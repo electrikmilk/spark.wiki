@@ -31,7 +31,7 @@ class Articles extends FetchStore {
 }
 ```
 
-Content is usually expected to load almost immediately and this can lead to `fetch()`-fatigu e if called outside the constructor.
+Content is usually expected to load almost immediately and this can lead to `fetch()`-fatigue if called outside the constructor.
 
 ## Error Handling
 
