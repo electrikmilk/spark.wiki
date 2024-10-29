@@ -44,7 +44,7 @@ myElement.registerAttribute('lazy-image', new ImageAttribute)
 Get the value of an attribute.
 
 ```javascript
-myElement.attribute('image');
+myElement.getAttribute('image');
 ```
 
 ## Register Elements
