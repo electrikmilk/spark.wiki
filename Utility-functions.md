@@ -38,7 +38,7 @@ Check if a value is truly empty.
 
 | Empty  |  Not Empty |
 | ------ | ---------- |
-| `{}`, `[]`, `null`, `undefined`, `typeof 'undefined'` | `false`, `0` |
+| `{}`, `[]`, `null`, `undefined`, `typeof 'undefined'` | `false`, `0`, etc. |
 
 ```javascript
 if(empty(value)) {
