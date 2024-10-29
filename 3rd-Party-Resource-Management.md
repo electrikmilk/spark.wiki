@@ -1,5 +1,7 @@
 ## Resources
 
+Spark has an abstraction for easily controlled resources designed for conditionally loading resources, waiting to load resources until the page loads, and loading resources, later on, to squeeze out the best initial page load time.
+
 There are 3 built-in types of resources:
 
 - `JavaScriptResource(src, attrs = {})`
@@ -7,6 +9,8 @@ There are 3 built-in types of resources:
 - `GoogleFontResource(name, weights = [400, 500, 600, 700])`
 
 All of these extend the `Resource` class. Each resource overrides the `load()` method to load its specific type of resource. `attrs` are passed to an [`element()`](https://github.com/electrikmilk/spark/wiki/HTML-&-DOM#element) function for the `</head>` tag the resource creates.
+
+To load an individual resource, call it's `load()` method.
 
 ## Resource Manager
 
