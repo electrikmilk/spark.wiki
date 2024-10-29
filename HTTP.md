@@ -41,6 +41,7 @@ To catch errors and add additional methods for an API endpoint response. Spark s
 class Articles extends FetchStore {
     constructor() {
         super('https://example.com/api/v1/articles');
+        this.fetch();
     }
 
     onError(err) {
