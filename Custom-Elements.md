@@ -41,6 +41,12 @@ Then, to use your custom attribute, you'll need to register it with your custom 
 myElement.registerAttribute('lazy-image', new ImageAttribute)
 ```
 
+Get the value of an attribute.
+
+```javascript
+myElement.attribute('image');
+```
+
 ## Register Elements
 
 To use your custom element, use `defineElements()`.
