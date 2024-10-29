@@ -32,7 +32,9 @@ class Articles extends FetchStore {
 }
 ```
 
-By extending, you can also automatically fetch in the constructor if desired. This isn't done automatically in `FetchStore` for performance considerations, as HTTP resources should only be loaded when needed.
+By extending, you can also automatically fetch in the constructor if desired. This isn't done automatically in the base `FetchStore`, as only loading HTTP resources when they are used can make for more performant code.
+
+When multiple things need to be loaded in, such as various lists of data, an extension is much more called for anyhow.
 
 ```javascript
 class Articles extends FetchStore {
