@@ -23,6 +23,8 @@ firstLaunch.size(); // Gets the size of the local storage value.
 firstLaunch.value(); // Get local storage value with no default value.
 ```
 
+Keep in mind, the local storage item is managed by Spark. It preserves the type of the value by putting the value in an object and stringifying it into a JSON value. When using `get()`, the JSON value of the local storage item is parsed and the value is returned with its type preserved.
+
 ## Local Storage Store
 
 Spark also provides a `Store` for local storage items. It uses a `LocalStorageValue` object to get and set the value of the local storage item. Methods `remove()` and `clear()` are passed through.
