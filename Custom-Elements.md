@@ -1,10 +1,10 @@
-## Create a custom element
+## Custom elements
 
 ```javascript
 const myElement = new CustomElement('lazy-image);
 ```
 
-## Add custom attributes
+## Custom attributes
 
 Extend the `CustomElementAttribute` class.
 
@@ -35,15 +35,22 @@ class ImageAttribute extends CustomElementAttribute {
 }
 ```
 
-Then register it with your custom element.
+Then, to use your custom attribute, you'll need to register it with your custom element.
 
+```javascript
+myElement.registerAttribute('lazy-image', new ImageAttribute)
 ```
-myElement.registerAttribute('image', new ImageAttribute)
 
-```
+## Register Elements
 
-Then, to use your custom element, use `defineElements()`.
+To use your custom element, use `defineElements()`.
 
 ```javascript
 spark.defineElements(myElement);
+```
+
+Then include it in the HTML DOM.
+
+```javascript
+<lazy-image image=""/>
 ```
