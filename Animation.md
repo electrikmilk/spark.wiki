@@ -2,7 +2,7 @@ Spark provides functions and classes for standard UI animation and creating cust
 
 ## `Animation`
 
-Spark provides an `Animation` object with functions for easily animating elements with standard animations included with Spark. All animations animate forwards with a custom cubic-bezier easing to create a nice smooth feel.
+Spark provides an `Animation` object with methods for easily animating elements with standard animations included with Spark. All animations animate forwards with a custom cubic-bezier easing to create a nice smooth feel.
 
 ### Standard Animations
 
