@@ -4,7 +4,7 @@ Almost all HTTP objects in Spark have a `busy` property with a [`Store`](https:/
 
 ## Fetch Store
 
-A `FetchStore` extends a store and models its value on the response from the provided URL using the native [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API). The initial value is an empty object, but you can optionally specify an object with empty values.
+A `FetchStore` extends a store and models its value on the response from the provided URL using the native [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API).
 
 ```javascript
 const posts = new FetchStore("http://example.com/api/v1/posts", initialValue = {});
