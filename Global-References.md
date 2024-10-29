@@ -1,4 +1,4 @@
-Spark provides a method of creating a global map of object references that can then be accessed from anywhere.
+Spark provides a global map of object references that can be accessed anywhere.
 
 ## Define Reference
 
