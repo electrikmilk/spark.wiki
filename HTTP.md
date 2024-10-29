@@ -10,7 +10,7 @@ A `FetchStore` extends a store and models its value on the response from the pro
 const posts = new FetchStore("http://example.com/api/v1/posts", initialValue = {});
 ```
 
-This will fetch the URL provided with `fetch()` and set the value of the store to the JSON response. You can then refresh the value of the store using the `fetch()` method again.
+This will fetch the URL provided with `fetch()` and set the value of the store to the JSON response.
 
 ```javascript
 posts.fetch();
