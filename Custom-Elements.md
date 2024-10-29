@@ -57,6 +57,6 @@ spark.defineElements(myElement);
 
 Then include it in the HTML DOM.
 
-```javascript
+```html
 <lazy-image image=""/>
 ```
