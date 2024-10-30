@@ -33,6 +33,24 @@ class Articles extends FetchStore {
 
 Various page content may be expected to load almost immediately and this can lead to `fetch()`-fatigue if called outside the constructor.
 
+### Response Handling
+
+You can optionally custom handle the response before it is set on the store.
+
+```javascript
+class Articles extends FetchStore {
+    constructor() {
+        super('https://example.com/api/v1/articles');
+        this.fetch();
+    }
+
+    onResponse(data) {
+        // Transform data then return...
+        return data;
+    }
+}
+```
+
 ### Error Handling
 
 To catch errors and add additional methods for an API endpoint response. Spark sets a method to override called `onError()`, which is called when an error is caught in the request.
@@ -49,3 +67,4 @@ class Articles extends FetchStore {
     }
 }
 ```
+
