@@ -35,7 +35,7 @@ Various page content may be expected to load almost immediately and this can lea
 
 ### Response Handling
 
-You can optionally custom handle the response before it is set on the store.
+You can optionally custom handle the response before it is set on the store by overriding `onResponse()`.
 
 ```javascript
 class Articles extends FetchStore {
