@@ -1,7 +1,7 @@
 ## Custom elements
 
 ```javascript
-const myElement = new CustomElement('lazy-image);
+const myElement = new CustomElement('lazy-image');
 ```
 
 ## Custom attributes
