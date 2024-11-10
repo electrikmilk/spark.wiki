@@ -35,6 +35,8 @@ class ImageAttribute extends CustomElementAttribute {
 }
 ```
 
+`updated()` is distinct from `changed()` as it is run anytime the attribute is added, changed, or removed.
+
 Then, to use your custom attribute, you'll need to register it with your custom element.
 
 ```javascript
