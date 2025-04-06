@@ -24,10 +24,15 @@ Provide resources to a `ResourceManager`:
 const resources = new ResourceManager(
     new JavaScriptResource(CDN_URL),
 );
+```
+
+Then when they are ready to be loaded:
+
+```javascript
 resources.load();
 ```
 
-Or it can then be appended to and then loaded.
+A resource manager can be also appended to and then loaded.
 
 ```javascript
 if(load_THIS_resource) {
