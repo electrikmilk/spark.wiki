@@ -1,4 +1,8 @@
-Spark has an abstraction for easily controlled resources designed for conditionally loading resources, waiting to load resources until the page loads, and loading resources later on to squeeze out the best initial page load time.
+Spark has an abstraction for easily controlled resources designed for:
+
+- Waiting to load resources until the page loads.
+- Conditionally loading resources.
+- Loading resources later on to squeeze out the best initial page load time.
 
 ## Resources
 
