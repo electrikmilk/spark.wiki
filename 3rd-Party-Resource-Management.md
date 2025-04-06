@@ -1,8 +1,8 @@
-Spark has an abstraction for easily controlled resources designed for:
+Spark has an abstraction for easily controlled resources designed to:
 
-- Waiting to load resources until the page loads.
-- Conditionally loading resources.
-- Loading resources later on to squeeze out the best initial page load time.
+- Wait to load resources until the page loads.
+- Conditionally load resources.
+- Load resources later on to squeeze out the best initial page load time.
 
 ## Resources
 
@@ -12,9 +12,9 @@ There are 3 built-in types of resources:
 - `StylesheetResource(href, attrs = {})`
 - `GoogleFontResource(name, weights = [400, 500, 600, 700])`
 
-All of these extend the `Resource` class. Each resource overrides the `load()` method to load its specific type of resource. `attrs` are passed to an [`element()`](https://github.com/electrikmilk/spark/wiki/HTML-&-DOM#element) function for the `</head>` tag the resource creates.
+All of these extend the `Resource` class. Each resource overrides the `load()` method to load its specific type of resource. The `attrs` are passed to an [`element()`](https://github.com/electrikmilk/spark/wiki/HTML-&-DOM#element) function, and a `<head/>` tag is created for the resource.
 
-To load an individual resource, call it's `load()` method.
+Resources are never implicitly loaded. To load an individual resource, call its `load()` method.
 
 ## Resource Manager
 
