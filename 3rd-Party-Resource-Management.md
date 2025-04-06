@@ -18,7 +18,7 @@ Resources are never implicitly loaded. To load an individual resource, call its 
 
 ## Resource Manager
 
-These resources can then be provided to a `ResourceManager` which is given initial resources its then told to load.
+Provide resources to a `ResourceManager`:
 
 ```javascript
 const resources = new ResourceManager(
