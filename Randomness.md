@@ -57,7 +57,7 @@ x.max = 10;
 
 ## Random Store
 
-A `RandomStore` is an extension of [`Store`](https://github.com/electrikmilk/spark/wiki/Reactivity#standard-data-store) and `RNG`* (*just borrows the `new()` method).
+A `RandomStore` is an extension of [`Store`](https://github.com/electrikmilk/spark/wiki/Reactivity#standard-data-store) and `RNG` (passes it to an internal instance `rng`).
 
 ```javascript
 const randomY = new RandomStore(0,0,window.innerHeight);
