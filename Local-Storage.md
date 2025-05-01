@@ -10,6 +10,7 @@ const feedCache = new Cache('rss-feed', async () => {
 // These all run get()
 feedCache.size()
 feedCache.empty()
+
 feedCache.remove()
 ```
 
