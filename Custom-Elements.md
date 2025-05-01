@@ -20,7 +20,7 @@ myElement.registerAttribute('image', new ImageAttribute);
 myElement.addInternals();
 ```
 
-## Register Elements
+## Register Element
 
 To use your custom element, use `defineElements()`.
 
