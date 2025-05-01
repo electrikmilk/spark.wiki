@@ -12,7 +12,7 @@ feedCache.size()
 feedCache.empty()
 
 // Flush the cached value
-feedCache.remove()
+feedCache.forget()
 ```
 
 It's made for async functions.
