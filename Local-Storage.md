@@ -1,3 +1,26 @@
+## Cache
+
+This is similar to a Laravel concept, but not a singleton. Create an instance of Cache to manipulate the cached value:
+
+```javascript
+const feedCache = new Cache('rss-feed', async () => {
+    return await fetch('/articles').then(r => r.text())
+});
+
+feedCache.size()
+feedCache.empty()
+feedCache.remove()
+```
+
+It's made for async functions.
+
+```javascript
+// This will either return a promise or the value directly from local storage.
+const feedXML = await feedCache.get();
+```
+
+Just like the other local storage classes, it's compatible with all types of values and keeps value types intact by enclosing the value in an object (if it's not an object value), then later using that value if it detects it.
+
 ## Manage Local Storage Item
 
 Spark provides a class for using a local storage value while keeping the value type intact. It also allows for a default value and provides useful methods like `size()` and `empty()`.
