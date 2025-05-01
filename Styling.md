@@ -8,7 +8,7 @@ obj2CSS({"input":{"color":"green"}}); // Result: input{color:green;}
 
 ## Apply multiple styles to an element
 
-This function allows for the application of CSS properties to an `HTMLElement` reference.
+This function allows for the application of multiple CSS properties to an `HTMLElement` reference.
 
 ```javascript
 applyStyle(element, {
