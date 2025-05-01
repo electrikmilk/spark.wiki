@@ -1,6 +1,6 @@
 ## Cache
 
-This is similar to a Laravel concept, but not a singleton. Create an instance of Cache to manipulate the cached value:
+This is similar to a Laravel concept, but not a singleton. Create an instance of Cache to manipulate a cached value:
 
 ```javascript
 const feedCache = new Cache('rss-feed', async () => {
