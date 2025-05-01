@@ -40,7 +40,7 @@ class ImageAttribute extends CustomElementAttribute {
 Then, to use your custom attribute, you'll need to register it with your custom element.
 
 ```javascript
-myElement.registerAttribute('lazy-image', new ImageAttribute)
+myElement.registerAttribute('image', new ImageAttribute)
 ```
 
 Get the value of an attribute.
