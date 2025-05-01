@@ -7,7 +7,7 @@ const feedCache = new Cache('rss-feed', async () => {
     return await fetch('/articles').then(r => r.text())
 });
 
-// These all run get()
+// These run get()
 feedCache.size()
 feedCache.empty()
 
