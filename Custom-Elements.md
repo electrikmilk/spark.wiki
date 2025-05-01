@@ -6,18 +6,18 @@ const myElement = new CustomElement('lazy-image');
 myElement.getAttribute('id');
 ```
 
-### Attach internals
-
-```javascript
-myElement.addInternals();
-```
-
 ### Register Custom Attribute
 
 To use a custom attribute, you'll need to register it with a custom element.
 
 ```javascript
 myElement.registerAttribute('image', new ImageAttribute);
+```
+
+### Attach internals
+
+```javascript
+myElement.addInternals();
 ```
 
 ## Custom attributes
