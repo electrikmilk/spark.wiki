@@ -61,6 +61,8 @@ A `RandomStore` is an extension of [`Store`](https://github.com/electrikmilk/spa
 
 ```javascript
 const randomY = new RandomStore(0,0,window.innerHeight);
+randomY.rng.min = 5;
+randomY.rng.max = 10;
 
 // Subscribe to random value.
 randomY.model(() => {
