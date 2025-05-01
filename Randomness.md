@@ -50,6 +50,8 @@ new RNG(init, min, max);
 ```javascript
 const x = new RNG(0, 0, window.innerWidth);
 x.new(); // Creates a new random value and returns it.
+let currentValue = x.value;
+x.min = 5;
 ```
 
 ## Random Store
