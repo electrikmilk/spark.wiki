@@ -11,6 +11,7 @@ const feedCache = new Cache('rss-feed', async () => {
 feedCache.size()
 feedCache.empty()
 
+// Flush the cached value
 feedCache.remove()
 ```
 
