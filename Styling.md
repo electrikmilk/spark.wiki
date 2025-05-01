@@ -6,7 +6,7 @@ Spark provides a function that will turn an object of CSS rules, where the key i
 obj2CSS({"input":{"color":"green"}}); // Result: input{color:green;}
 ```
 
-## Apply styles to element
+## Apply multiple styles to an element
 
 This function allows for the application of CSS properties to an `HTMLElement` reference.
 
