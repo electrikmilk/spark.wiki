@@ -23,4 +23,8 @@ Spark provides a [`Store`](https://github.com/electrikmilk/spark/wiki/Reactivity
 
 ```javascript
 const darkMode = new MediaStore('(prefers-color-scheme: dark)');
+
+let icon = (darkMode.value) ? 'moon' : 'sun';
+
+darkMode.model((newValue) => icon = (newValue ? 'moon' : 'sun'));
 ```
