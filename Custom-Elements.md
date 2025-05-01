@@ -1,7 +1,23 @@
-## Custom elements
+## Custom Element
 
 ```javascript
 const myElement = new CustomElement('lazy-image');
+
+myElement.getAttribute('id');
+```
+
+### Attach internals
+
+```javascript
+myElement.addInternals();
+```
+
+### Register Custom Attribute
+
+To use a custom attribute, you'll need to register it with a custom element.
+
+```javascript
+myElement.registerAttribute('image', new ImageAttribute);
 ```
 
 ## Custom attributes
@@ -36,12 +52,6 @@ class ImageAttribute extends CustomElementAttribute {
 ```
 
 `updated()` is distinct from `changed()` as it is run anytime the attribute is added, changed, or removed.
-
-Then, to use your custom attribute, you'll need to register it with your custom element.
-
-```javascript
-myElement.registerAttribute('image', new ImageAttribute)
-```
 
 Get the value of an attribute.
 
