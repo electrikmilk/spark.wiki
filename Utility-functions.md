@@ -85,3 +85,17 @@ Sort object by keys with an optional compare function.
 ```javascript
 sortObj(obj, compareFn);
 ```
+
+---
+
+### Size Of
+
+Get the size of a value.
+
+- If the value is an object, it returns a count of all of the keys in the entire object.
+- If the object is a string or an array, it returns the length of the value.
+- Otherwise, it returns the value as it's likely a number type value.
+
+```javascript
+sizeOf(value)
+```
