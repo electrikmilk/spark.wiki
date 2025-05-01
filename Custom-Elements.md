@@ -20,7 +20,21 @@ myElement.registerAttribute('image', new ImageAttribute);
 myElement.addInternals();
 ```
 
-## Custom attributes
+## Register Elements
+
+To use your custom element, use `defineElements()`.
+
+```javascript
+spark.defineElements(myElement);
+```
+
+Then include it in the HTML DOM.
+
+```html
+<lazy-image image=""/>
+```
+
+## Custom Attribute
 
 Extend the `CustomElementAttribute` class.
 
@@ -57,18 +71,4 @@ Get the value of an attribute.
 
 ```javascript
 myElement.getAttribute('image');
-```
-
-## Register Elements
-
-To use your custom element, use `defineElements()`.
-
-```javascript
-spark.defineElements(myElement);
-```
-
-Then include it in the HTML DOM.
-
-```html
-<lazy-image image=""/>
 ```
