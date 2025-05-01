@@ -12,7 +12,8 @@ This function allows for the application of multiple CSS properties to an `HTMLE
 
 ```javascript
 applyStyle(element, {
-    paddingTop: '5px'
+    paddingTop: '5px',
+    color: 'white'
 });
 ```
 
