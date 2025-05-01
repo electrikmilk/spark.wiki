@@ -52,6 +52,7 @@ const x = new RNG(0, 0, window.innerWidth);
 x.new(); // Creates a new random value and returns it.
 let currentValue = x.value;
 x.min = 5;
+x.max = 10;
 ```
 
 ## Random Store
