@@ -83,6 +83,8 @@ You can also create your custom animations that the standard methods use to achi
 Animation.animate(element: HTMLElement, keyframes: Keyframe[], duration = 1000, iterations = 1);
 ```
 
+It uses JavaScript's Animations API [keyframe formats](https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API/Keyframe_Formats).
+
 The animations created using this method will also use the same configuration to give your animations a smooth feel and retain the changes made in the animation.
 
 ## Transition Element State
