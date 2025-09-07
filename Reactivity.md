@@ -26,7 +26,7 @@ countUpButton.onclick = () => {
 
 ### Modeling the Value
 
-The `Store` provides the `model()` method to subscribe to updates to its value. Similar to the `update()` method, it accepts a handler that will be provided the initial value of the store, and then any subsequent updates to its value.
+The `Store` provides the `model()` method to subscribe to updates to its value. It accepts a handler that will be provided the initial value of the store, and then any subsequent updates to its value.
 
 ```javascript
 counter.model((value) => {
