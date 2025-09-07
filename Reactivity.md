@@ -50,12 +50,10 @@ counter.bind(inputElement);
 
 #### Custom
 
-You can optionally provide a custom handler for when this element is updated.
+You can optionally use a custom handler to update an element based on the value of a store, such as creating an HTML list in an element from an array or object, or hiding an element, etc.
 
 ```javascript
-counter.bind(inputElement, (element, value) {
-   element.style.display = value ? 'block' : 'none';
-});
+counter.bind(inputElement, (element, value) => element.style.display = value ? 'block' : 'none');
 ```
 
 ### Misc
