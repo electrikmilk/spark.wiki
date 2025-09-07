@@ -14,7 +14,7 @@ There are 3 built-in types of resources:
 
 All of these extend the `Resource` class. Each resource overrides the `load()` method to load its specific type of resource. The `attrs` are passed to an [`element()`](https://github.com/electrikmilk/spark/wiki/HTML-&-DOM#element) function and places the tag in the `<head/>`.
 
-Resources are never implicitly loaded. To load an individual resource, call its `load()` method.
+Resources are never loaded automatically. To load an individual resource, call its `load()` method.
 
 ## Resource Manager
 
