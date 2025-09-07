@@ -38,8 +38,8 @@ counter.model((value) => {
 
 You can subscribe an element to a store.
 
-- For a div, this would automatically set the inner text to the store value.
-- For an input, this would automatically set the input's value to the store value and change the value of the store when the value of that input changes.
+- For a div, this would automatically model the inner text to the store value.
+- For an input, this would automatically model the input's value to the store value and change the value of the store when the value of that input changes.
 - For a button, this would automatically set the text label to the store value.
 
 ```javascript
