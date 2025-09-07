@@ -89,7 +89,7 @@ The animations created using this method will also use the same configuration to
 
 ## Transition Element State
 
-Spark provides a function for animating the transitioning of the state of an element to a new state. It fades out the element and then awaits a provided handler function, then fades the element back in.
+Spark provides a function for animating the transition of the state of an element to a new state. It fades out the element and then awaits a provided handler function, then fades the element back in.
 
 ```javascript
 await refreshElement(element, async (element) => {
@@ -123,7 +123,7 @@ The `Scene` class accepts `Actor` arguments.
 const myScene = new Scene(actor, ...Actor[]);
 ```
 
-A `Scene` can then be `play()`'d. This will then play each `Actor`'s animation syncronously.
+A `Scene` can then be `play()`'d. This will then play each `Actor`'s animation synchronously.
 
 ```javascript
 myScene.play();
