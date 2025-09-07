@@ -36,11 +36,13 @@ counter.model((value) => {
 
 ### Binding Elements
 
-You can subscribe an element to a store.
+You can subscribe to an element in a store. 
 
-- For a div, this would automatically models the inner text to the store value.
-- For an input, this would automatically models the input's value to the store value and change the value of the store when the value of that input changes.
-- For a button, this would automatically models the text label to the store value.
+#### Automatic modeling
+
+- For a div, this will automatically model the inner text to the store value.
+- For an input, this will automatically model the input's value to the store value and change the value of the store when the value of that input changes.
+- For a button, this will automatically model the button's text label to the store value.
 
 ```javascript
 counter.bind(inputElement);
@@ -58,7 +60,7 @@ counter.bind(inputElement, (element, value) {
 
 ```javascript
 counter.size(); // Get the length of the value, otherwise returns 0.
-counter.empty(); // Returns a boolean based on if the value is empty.
+counter.empty(); // Returns a boolean based on whether the value is empty.
 ```
 
 Spark includes additional types of stores that extend the `Store` class but model their value based on handling various input.
