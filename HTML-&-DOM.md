@@ -1,21 +1,21 @@
 ## Element
 
 ```javascript
-element(...elements);
+createElement(...elements);
 ```
 
 Creates and returns an HTML element. Appends `elements` to the created element.
 
 ```javascript
-element(
-    element(),
+createElement(
+    createElement(),
 );
 ```
 
 It can also contain objects for the configuration of the element, either containing attributes or properties.
 
 ```javascript
-element({tag: "button"}, text("Button Text"));
+createElement({tag: "button"}, text("Button Text"));
 ```
 
 ## Text Node
@@ -60,7 +60,7 @@ inputTag(element);
 
 ## Get element selector
 
-Generate selector for an element based on ID and class.
+Generate a selector for an element based on ID and class.
 
 ```javascript
 getSelector(element);
