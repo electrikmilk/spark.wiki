@@ -36,7 +36,11 @@ counter.model((value) => {
 
 ### Binding Elements
 
-You can subscribe an element to a store. For example, this would automatically model a value to an input and change the value of the store when the value of that input changes.
+You can subscribe an element to a store.
+
+- For a div, this would automatically set the inner text to the store value.
+- For an input, this would automatically set the input's value to the store value and change the value of the store when the value of that input changes.
+- For a button, this would automatically set the text label to the store value.
 
 ```javascript
 counter.bind(inputElement);
