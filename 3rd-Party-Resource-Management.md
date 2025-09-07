@@ -3,6 +3,7 @@ Spark has an abstraction for easily controlled resources designed to:
 - Wait to load resources until the page loads.
 - Conditionally load resources.
 - Load resources later on to squeeze out the best initial page load time.
+- Easily manage external resources.
 
 ## Resources
 
