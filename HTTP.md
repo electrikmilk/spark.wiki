@@ -1,7 +1,3 @@
-## Busy State
-
-Almost all HTTP objects in Spark have a `busy` property with a [`Store`](https://github.com/electrikmilk/spark/wiki/Reactivity#standard-data-store) as the value so that their busy state can be modeled.
-
 ## Fetch Store
 
 A `FetchStore` extends a store and models its value on the response from the provided URL using the native [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API).
@@ -15,6 +11,10 @@ This will fetch the URL provided with `fetch()` and set the value of the store t
 ```javascript
 posts.fetch();
 ```
+
+## Busy State
+
+Fetch stores have a `busy` property with a [`Store`](https://github.com/electrikmilk/spark/wiki/Reactivity#standard-data-store) as the value. The busy state is automatically updated when a fetch triggers and is reset when a request Promise finishes.
 
 ## Extending Fetch Store
 
