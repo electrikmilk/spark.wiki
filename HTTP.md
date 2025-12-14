@@ -3,7 +3,7 @@
 A `FetchStore` extends a store and models its value on the response from the provided URL using the native [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API).
 
 ```javascript
-const posts = new FetchStore("http://example.com/api/v1/posts", initialValue = {});
+const posts = new FetchStore("http://example.com/api/v1/posts", options = {}, initialValue = {});
 ```
 
 This will fetch the URL provided with `fetch()` and set the value of the store to the JSON response.
