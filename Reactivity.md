@@ -1,5 +1,3 @@
-# Stores
-
 ## Standard Data Store
 
 Spark provides a `Store` class for data reactivity.
