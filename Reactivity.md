@@ -32,7 +32,7 @@ counter.model((value) => {
 
 ## Binding Elements
 
-You can subscribe to an element in a store. 
+You can subscribe an element in a store. 
 
 ### Automatic
 
