@@ -5,7 +5,10 @@ Create a view controller to switch between rendered views.
 ```javascript
 const controller = new ViewController('#selector');
 
-controller.load(view);
+controller.load(view1);
+
+// Animates using fade to transition between the views
+controller.load(view2);
 ```
 
 ## Views
