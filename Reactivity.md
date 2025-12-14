@@ -34,7 +34,7 @@ counter.model((value) => {
 
 You can subscribe to an element in a store. 
 
-#### Automatic
+### Automatic
 
 - For a div, this will automatically model the inner text to the store value.
 - For an input, this will automatically model the input's value to the store value and change the value of the store when the value of that input changes.
