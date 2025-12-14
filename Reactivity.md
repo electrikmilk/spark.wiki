@@ -1,12 +1,10 @@
-## Standard Data Store
-
 Spark provides a `Store` class for data reactivity.
 
 ```javascript
 const counter = new Store(initialValue: any)
 ```
 
-### Set & Update
+## Set & Update
 
 To modify the value of the store, you can use `set()` to set the value explicitly.
 
@@ -22,7 +20,7 @@ countUpButton.onclick = () => {
 };
 ```
 
-### Modeling the Value
+## Modeling the Value
 
 The `Store` provides the `model()` method to subscribe to updates to its value. It accepts a handler that will be provided the initial value of the store, and then any subsequent updates to its value.
 
@@ -32,7 +30,7 @@ counter.model((value) => {
 });
 ```
 
-### Binding Elements
+## Binding Elements
 
 You can subscribe to an element in a store. 
 
@@ -46,7 +44,7 @@ You can subscribe to an element in a store.
 counter.bind(inputElement);
 ```
 
-#### Custom
+### Custom
 
 You can optionally use a custom handler to update an element based on the value of a store, such as creating an HTML list in an element from an array or object, or hiding an element, etc.
 
@@ -54,7 +52,7 @@ You can optionally use a custom handler to update an element based on the value 
 counter.bind(inputElement, (element, value) => element.style.display = value ? 'block' : 'none');
 ```
 
-### Misc
+## Misc
 
 ```javascript
 counter.size(); // Get the length of the value, otherwise returns 0.
